@@ -84,6 +84,11 @@ topics:
       *Allocating, declaring, and accessing shared memory on a GPU*  
       [**E.7 Multi-GPU API**](https://slides.com/stim-lab/e-7-cuda-multi-gpu)  
       *Running algorithms across multiple GPUs*  
+
+  - name: Course Wrap-Up
+    material: |-
+      [**F.1 Heterogeneous Programming**](https://slides.com/stim-lab/f-1-heterogeneous-programming)  
+      *Programming heterogeneous systems using OpenCL, and using GPUs in MATLAB and Python*  
   
 ---
 
