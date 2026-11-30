@@ -82,7 +82,7 @@ topics:
       [(PDF) HW 7](/assets/pdf/par/homework/07-cuda-grids.pdf): CUDA grids  
       [**E.6 CUDA Shared Memory**](https://slides.com/stim-lab/e-6-cuda-shared-memory)  
       *Allocating, declaring, and accessing shared memory on a GPU*  
-      [**E.7 Heterogeneous API**](https://slides.com/stim-lab/e-7-cuda-heterogeneous-programming)  
+      [**E.7 Multi-GPU API**](https://slides.com/stim-lab/e-7-cuda-multi-gpu)  
       *Running algorithms across multiple GPUs*  
   
 ---
