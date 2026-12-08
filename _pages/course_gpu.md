@@ -14,7 +14,6 @@ topics:
       <span class="material-divider"></span>
       [**Processor-Level Parallelism**](/assets/pdf/par/A-2-processor-level.pdf)  
       *Limitations on automated parallelism*  
-      [(PDF) HW 1](/assets/pdf/par/homework/01-instruction-level-parallelism.pdf): Instruction-level dependencies and speedup  
       <span class="material-divider"></span>
       [**Software Development Platforms**](/assets/pdf/par/A-3-development.pdf)  
       *Useful platforms for building heterogeneous software*  
@@ -27,8 +26,6 @@ topics:
       parallelism. This includes memory instructions, caches and caching
       strategies, as well as how processors address memory latency with
       hyperthreading.*  
-      [(PDF) HW 2](/assets/pdf/par/homework/02-vocabulary.pdf): Paradigms and memory (vocabulary)  
-      [(PDF) HW 3](/assets/pdf/par/homework/03-caching.pdf): Cache planning
       <span class="material-divider"></span>
       [**B.2 CPU Profiling**](https://slides.com/stim-lab/pa-c-2-profiling)  
       Describes basic CPU timing, including high-resolution timers available in
@@ -54,12 +51,10 @@ topics:
     material: |-
       [**D.1 C++ Multithreading**](https://slides.com/stim-lab/d-1-multithreading)  
       *Using C++ std::thread with callback functions*  
-      [(PDF) HW 4](/assets/pdf/par/homework/04-multithreading.pdf)  
       **Multithreading Strategies**  
       *Strategies for basic parallelization in ray tracing, fluid dynamics, and n-body simulations*  
       [**D.2 Heat Equation**](https://slides.com/stim-lab/d-2-heat-equation)  
       *Case study in parallelizing partial differential equations*  
-      [(PDF) HW 5](/assets/pdf/par/homework/05-diffusion.pdf)  
       **Thread Optimization**  
       *Discussion of how to optimize parallel applications*  
       [**D.4 OpenMP**](https://slides.com/stim-lab/d-4-openmp)  
@@ -76,10 +71,8 @@ topics:
       *NVIDIA GPU implementations of common numerical libraries and Thrust*  
       [**E.4 CUDA Threads and Kernels**](https://slides.com/stim-lab/e-4-cuda-programming)  
       *CUDA language and how kernels are implemented and run on GPUs*  
-      [(PDF) HW 6](/assets/pdf/par/homework/06-cuda.pdf): CUDA language and API  
       [**E.5 CUDA Global Memory**](https://slides.com/stim-lab/e-5-cuda-global-memory)  
       *Managing global memory fetches through memory instructions and transactions*  
-      [(PDF) HW 7](/assets/pdf/par/homework/07-cuda-grids.pdf): CUDA grids  
       [**E.6 CUDA Shared Memory**](https://slides.com/stim-lab/e-6-cuda-shared-memory)  
       *Allocating, declaring, and accessing shared memory on a GPU*  
       [**E.7 Multi-GPU API**](https://slides.com/stim-lab/e-7-cuda-multi-gpu)  
