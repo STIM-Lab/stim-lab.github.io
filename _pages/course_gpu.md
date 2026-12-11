@@ -9,11 +9,12 @@ author_profile: false
 topics:
   - name: Intro to Parallel Computing
     material: |-
-      [**Course Introduction**](/assets/pdf/par/A-1-intro.pdf)  
+      [**Course Introduction**](https://slides.com/stim-lab/a-1-course-intro)  
       *Discussion of course expectations and resources*  
       <span class="material-divider"></span>
       [**Processor-Level Parallelism**](/assets/pdf/par/A-2-processor-level.pdf)  
       *Limitations on automated parallelism*  
+      [(PDF) HW 1](/assets/pdf/par/homework/01-instruction-level-parallelism.pdf): Instruction-level dependencies and speedup  
       <span class="material-divider"></span>
       [**Software Development Platforms**](/assets/pdf/par/A-3-development.pdf)  
       *Useful platforms for building heterogeneous software*  
